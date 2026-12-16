@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Isidoro4 (진형권) — Vulnerability Researcher</title>
-<meta name="description" content="Isidoro4 (진형권) — 세종대 정보보호학과. 해양 항법 시스템(ECDIS/NMEA) 취약점 분석, CVE 6건, LLM 에이전트 보안 연구, BoB 15기 취약점분석 트랙.">
+<meta name="description" content="Isidoro4 (진형권) — 세종대 정보보호학과. 해양 항법 시스템(ECDIS/NMEA) 취약점 분석, CVE 6건, ZeroDay.Cloud 2026 LiteLLM 0-day, BoB 15기 취약점분석 트랙.">
 <style>
   :root{
     --bg:#0b0f14; --panel:#111823; --line:#1f2a3a;
@@ -101,12 +101,10 @@
     <p>
       세종대학교 정보보호학과에 재학 중이며, 취약점 분석 및 오펜시브 보안을 공부하고 있습니다.
     </p>
-    <!--
     <p>
       현재는 OT 분야와 리눅스 커널 파일시스템 퍼징,
       LLM 에이전트 툴 체인 취약점 분석 등 다양한 범위를 공부하고 있습니다.
     </p>
-    -->
   </section>
 
   <!-- ============ CVE ============ -->
@@ -180,9 +178,10 @@
 
     <div class="card">
       <h4>LLM 보안 에이전트 Jailbreak / Defense 프레임워크</h4>
-      <div class="meta">2026.05 — 2026.11 (예정) · Security Factorial · PM</div>
+      <div class="meta">2026.05 — 2026.11 · Security Factorial · PM</div>
       <ul>
         <li>LLM 기반 보안 에이전트 대상 jailbreak 시나리오 도출 및 방어 프레임워크 설계</li>
+        <li>2026 정보보호 학술제(세종대) 프로젝트 부문 우수상</li>
       </ul>
       <span class="tag">LLM security</span><span class="tag">jailbreak</span><span class="tag">defense</span>
     </div>
@@ -192,8 +191,10 @@
       <div class="meta">2026.09 — 2026.12 (예정) · BoB 15기 취약점분석 트랙 · 팀 AIddite</div>
       <ul>
         <li>LLM 에이전트의 툴 체인 구조에서 발생하는 취약점 분석</li>
+        <li>LLM 게이트웨이 LiteLLM에서 0-day 발견 → ZeroDay.Cloud 2026(Black Hat Europe) 라이브 시연 성공 · 상금 $40,000</li>
+        <li>취약점은 메인테이너에 전달 · CVE 발급 대기 중</li>
       </ul>
-      <span class="tag">LLM agents</span><span class="tag">tool chain</span>
+      <span class="tag">LLM agents</span><span class="tag">tool chain</span><span class="tag">0-day</span>
     </div>
 
     <div class="card">
@@ -201,13 +202,12 @@
       <div class="meta">개인 프로젝트 · 진행 중</div>
       <span class="tag">avionics</span><span class="tag">embedded</span>
     </div>
-    <!--
+
     <div class="card">
       <h4>리눅스 커널 파일시스템 퍼징</h4>
       <div class="meta">개인 프로젝트 · 진행 중</div>
       <span class="tag">linux kernel</span><span class="tag">fuzzing</span><span class="tag">filesystem</span>
     </div>
-    -->
   </section>
 
   <!-- ============ 논문 ============ -->
@@ -251,7 +251,7 @@
           <td class="date">2025.09</td>
           <td>화이트햇스쿨 3기 우수 프로젝트</td>
           <td>우수상</td>
-          <td>팀 SeaBugs</td>
+          <td>TEAM. SeaBugs</td>
         </tr>
         <tr>
           <td class="date">2025.11</td>
@@ -275,13 +275,25 @@
           <td class="date">2026.10.23</td>
           <td>HITCON CTF 2026</td>
           <td>4위</td>
-          <td>Korea Hacking Club Alliance</td>
+          <td>TEAM. Korea Hacking Club Alliance</td>
         </tr>
         <tr>
           <td class="date">2026.11.07</td>
           <td>AEGIS CTF 2026 <span class="meta">국제 초청전 · NCSIST 주최</span><br><span class="meta"><a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=713887">보도</a></span></td>
           <td>1위</td>
-          <td>TEAM BoB</td>
+          <td>TEAM. BoB</td>
+        </tr>
+        <tr>
+          <td class="date">2026.11.27</td>
+          <td>2026 정보보호 학술제 <span class="meta">세종대학교 정보보호학과 주관 · 프로젝트 부문</span></td>
+          <td>우수상</td>
+          <td>TEAM. AI 너 그정도 아니야</td>
+        </tr>
+        <tr>
+          <td class="date">2026.12.10</td>
+          <td>ZeroDay.Cloud 2026 <span class="meta">Wiz_io 주최 · Black Hat Europe London</span><br><span class="meta">Target: LiteLLM · <a href="https://x.com/wiz_io/status/2130983597595378114?a=0v5xZ4szZkfF6CmiZTQ&amp;s=20">영상</a></span></td>
+          <td>pre-auth RCE<br><span class="meta">$40,000</span></td>
+          <td>TEAM. Best of the Best</td>
         </tr>
       </tbody>
     </table>
